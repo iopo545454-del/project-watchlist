@@ -2201,6 +2201,11 @@
         "t": "2026-12-01T01:54:41Z",
         "v": 41675920856.903564,
         "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 41808760197.19821,
+        "source_id": "nearstats_intents_summary"
       }
     ],
     "intents_volume_24h": [
@@ -4402,6 +4407,11 @@
       {
         "t": "2026-12-01T01:54:41Z",
         "v": 89124312.62931435,
+        "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 132839340.29463997,
         "source_id": "nearstats_intents_summary"
       }
     ],
@@ -6605,6 +6615,11 @@
         "t": "2026-12-01T01:54:41Z",
         "v": 938125360.1630647,
         "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 869832932.0259355,
+        "source_id": "nearstats_intents_summary"
       }
     ],
     "intents_volume_30d": [
@@ -8806,6 +8821,11 @@
       {
         "t": "2026-12-01T01:54:41Z",
         "v": 4290529796.2443275,
+        "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 4343973470.933448,
         "source_id": "nearstats_intents_summary"
       }
     ],
@@ -11009,6 +11029,11 @@
         "t": "2026-12-01T01:54:41Z",
         "v": 66514386.674065664,
         "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 66802508.18525253,
+        "source_id": "nearstats_intents_summary"
       }
     ],
     "confidential_tvl": [
@@ -13210,6 +13235,11 @@
       {
         "t": "2026-12-01T01:54:41Z",
         "v": 126097183.85146567,
+        "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 126937002.90312134,
         "source_id": "nearstats_intents_summary"
       }
     ],
@@ -15413,6 +15443,11 @@
         "t": "2026-12-01T01:54:41Z",
         "v": 152389.0,
         "source_id": "nearstats_intents_summary"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 152815.0,
+        "source_id": "nearstats_intents_summary"
       }
     ],
     "tvl_total": [
@@ -16915,53 +16950,18 @@
         "t": "2026-12-01T01:54:41Z",
         "v": 101663143.0,
         "source_id": "defillama_near_bridge_tvl"
+      },
+      {
+        "t": "2026-12-02T02:14:08Z",
+        "v": 102332334.0,
+        "source_id": "defillama_near_bridge_tvl"
       }
     ]
   },
   "events": [],
   "display_name": "NEAR Protocol",
-  "generated_at": "2026-12-01T01:54:41Z",
+  "generated_at": "2026-12-02T02:14:08Z",
   "chain_breakdown": [
-    {
-      "t": "2026-09-12T15:29:39Z",
-      "values": [
-        {
-          "chain": "Ethereum",
-          "value": 40152303.48398,
-          "display": "$40.2M"
-        },
-        {
-          "chain": "Near",
-          "value": 11504402.25472,
-          "display": "$11.5M"
-        },
-        {
-          "chain": "Solana",
-          "value": 5587849.67673,
-          "display": "$5.6M"
-        },
-        {
-          "chain": "Polygon",
-          "value": 136465.67082,
-          "display": "$136.5K"
-        },
-        {
-          "chain": "Binance",
-          "value": 8196.98078,
-          "display": "$8.2K"
-        },
-        {
-          "chain": "Arbitrum",
-          "value": 100.92012,
-          "display": "$101"
-        },
-        {
-          "chain": "Base",
-          "value": 19.11593,
-          "display": "$19"
-        }
-      ]
-    },
     {
       "t": "2026-09-12T20:31:19Z",
       "values": [
@@ -26518,6 +26518,46 @@
         {
           "chain": "Base",
           "value": 18.30562,
+          "display": "$18"
+        }
+      ]
+    },
+    {
+      "t": "2026-12-02T02:14:08Z",
+      "values": [
+        {
+          "chain": "Ethereum",
+          "value": 49663633.58176,
+          "display": "$49.7M"
+        },
+        {
+          "chain": "Near",
+          "value": 42306503.38154,
+          "display": "$42.3M"
+        },
+        {
+          "chain": "Solana",
+          "value": 7557189.75576,
+          "display": "$7.6M"
+        },
+        {
+          "chain": "Binance",
+          "value": 2353047.60506,
+          "display": "$2.4M"
+        },
+        {
+          "chain": "Polygon",
+          "value": 451840.97978,
+          "display": "$451.8K"
+        },
+        {
+          "chain": "Arbitrum",
+          "value": 100.60456,
+          "display": "$101"
+        },
+        {
+          "chain": "Base",
+          "value": 18.4091,
           "display": "$18"
         }
       ]
