@@ -1,10 +1,10 @@
 {
   "version": 1,
   "latest_run": {
-    "run_id": "direct-data-20261221T150425Z",
-    "started_at": "2026-12-21T15:04:25Z",
-    "completed_at": "2026-12-21T15:04:28Z",
-    "status": "active",
+    "run_id": "direct-data-20261222T002901Z",
+    "started_at": "2026-12-22T00:29:01Z",
+    "completed_at": "2026-12-22T00:31:08Z",
+    "status": "partial",
     "projects_checked": [
       "07-kinetiq",
       "08-grass",
@@ -21,8 +21,8 @@
       "26-compute-horde"
     ],
     "sources_checked": 20,
-    "sources_ok": 16,
-    "sources_failed": 0,
+    "sources_ok": 13,
+    "sources_failed": 3,
     "sources_skipped": 4,
     "project_results": [
       {
@@ -90,21 +90,33 @@
       },
       {
         "slug": "18-drv-derive",
-        "status": "active",
+        "status": "partial",
         "sources_checked": 3,
-        "sources_ok": 3,
-        "sources_failed": 0,
+        "sources_ok": 2,
+        "sources_failed": 1,
         "sources_skipped": 0,
-        "errors": []
+        "errors": [
+          {
+            "source_id": "defillama_derive_tvl",
+            "status": "failed",
+            "error": "TimeoutError('The read operation timed out')"
+          }
+        ]
       },
       {
         "slug": "20-bio",
-        "status": "active",
+        "status": "error",
         "sources_checked": 1,
-        "sources_ok": 1,
-        "sources_failed": 0,
+        "sources_ok": 0,
+        "sources_failed": 1,
         "sources_skipped": 0,
-        "errors": []
+        "errors": [
+          {
+            "source_id": "defillama_bio_tvl",
+            "status": "failed",
+            "error": "TimeoutError('The read operation timed out')"
+          }
+        ]
       },
       {
         "slug": "23-eigencloud",
@@ -117,12 +129,18 @@
       },
       {
         "slug": "24-chutes",
-        "status": "active",
+        "status": "partial",
         "sources_checked": 3,
-        "sources_ok": 2,
-        "sources_failed": 0,
+        "sources_ok": 1,
+        "sources_failed": 1,
         "sources_skipped": 1,
-        "errors": []
+        "errors": [
+          {
+            "source_id": "defillama_chutes_tvl",
+            "status": "failed",
+            "error": "TimeoutError('The read operation timed out')"
+          }
+        ]
       },
       {
         "slug": "25-lium",
