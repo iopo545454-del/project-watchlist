@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T13:40:34Z",
+  "generated_at": "2026-12-23T22:52:31Z",
   "projects": {
     "01-pod": {
       "display_name": "POD / Dolphin",
@@ -111,15 +111,15 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/07-kinetiq.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "tvl_total",
           "group": "tvl",
           "label": "TVL",
-          "value": 580248678,
+          "value": 591824741,
           "unit": "usd",
-          "display": "$580.2M",
+          "display": "$591.8M",
           "change": null,
           "source_id": "defillama_kinetiq_khype_tvl",
           "source_url": "https://api.llama.fi/protocol/kinetiq-khype",
@@ -130,8 +130,8 @@
       "chain_breakdown": [
         {
           "chain": "Hyperliquid L1",
-          "value": 580248678.19597,
-          "display": "$580.2M"
+          "value": 591824741.89666,
+          "display": "$591.8M"
         }
       ],
       "open_adapter_work": [],
@@ -144,7 +144,7 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/08-grass.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "tvl_total",
@@ -171,7 +171,7 @@
       "status": "skipped",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/12-akt-akash.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [],
       "chain_breakdown": [],
       "open_adapter_work": [],
@@ -186,7 +186,7 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/14-vvv-venice.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "tvl_total",
@@ -213,16 +213,16 @@
       "status": "active",
       "summary": "The corrected DefiLlama adapter captures Virtuals' 1% USDC/USDG platform fee at Base and Robinhood tax-manager wallets as protocol revenue; wallet ownership, net retention and any VIRTUAL buyback/burn/staking route remain open.",
       "methodology_file": "projects/15-virtuals.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "total24h",
           "group": "fees_revenue",
           "label": "24h",
-          "value": 1895,
+          "value": 1780,
           "unit": "usd",
-          "display": "$1.9K",
-          "change": "-18.7%",
+          "display": "$1.8K",
+          "change": "-23.6%",
           "source_id": "defillama_virtuals_fees",
           "source_url": "https://api.llama.fi/summary/fees/virtuals-protocol?dataType=dailyFees",
           "source_quality": "third_party_adapter",
@@ -285,7 +285,7 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/16-worldcoin-wld.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "tvl_total",
@@ -312,7 +312,7 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/17-near.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "intents_volume_all_time",
@@ -396,9 +396,9 @@
           "id": "intents_unique_users_7d",
           "group": "intents",
           "label": "Intents unique users (7d)",
-          "value": 162285,
+          "value": 161245,
           "unit": "count",
-          "display": "162.3K",
+          "display": "161.2K",
           "change": null,
           "source_id": "nearstats_intents_summary",
           "source_url": "https://nearstats.org/api/near/summary",
@@ -409,9 +409,9 @@
           "id": "tvl_total",
           "group": "tvl",
           "label": "TVL",
-          "value": 85307555,
+          "value": 84685428,
           "unit": "usd",
-          "display": "$85.3M",
+          "display": "$84.7M",
           "change": null,
           "source_id": "defillama_near_bridge_tvl",
           "source_url": "https://api.llama.fi/protocol/near",
@@ -422,37 +422,37 @@
       "chain_breakdown": [
         {
           "chain": "Ethereum",
-          "value": 44902454.87709,
-          "display": "$44.9M"
+          "value": 43983262.79407,
+          "display": "$44.0M"
         },
         {
           "chain": "Near",
-          "value": 29974986.70389,
-          "display": "$30.0M"
+          "value": 30290176.79219,
+          "display": "$30.3M"
         },
         {
           "chain": "Solana",
-          "value": 6881118.6573,
+          "value": 6850129.04339,
           "display": "$6.9M"
         },
         {
           "chain": "Binance",
-          "value": 3199033.23574,
+          "value": 3217475.79935,
           "display": "$3.2M"
         },
         {
           "chain": "Polygon",
-          "value": 349843.45723,
-          "display": "$349.8K"
+          "value": 344265.33073,
+          "display": "$344.3K"
         },
         {
           "chain": "Arbitrum",
-          "value": 100.54693,
+          "value": 100.55591,
           "display": "$101"
         },
         {
           "chain": "Base",
-          "value": 18.2071,
+          "value": 18.15128,
           "display": "$18"
         }
       ],
@@ -466,7 +466,7 @@
       "status": "active",
       "summary": "Fees, TVL, and aggregate options volume are fetchable; OI by underlying, buyback wallet mapping, collateral composition, and market-quality adapters remain open.",
       "methodology_file": "projects/18-drv-derive.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "total24h",
@@ -511,9 +511,9 @@
           "id": "tvl_total",
           "group": "tvl_collateral",
           "label": "TVL",
-          "value": 153894900,
+          "value": 153102146,
           "unit": "usd",
-          "display": "$153.9M",
+          "display": "$153.1M",
           "change": null,
           "source_id": "defillama_derive_tvl",
           "source_url": "https://api.llama.fi/protocol/derive",
@@ -524,12 +524,12 @@
       "chain_breakdown": [
         {
           "chain": "Ethereum",
-          "value": 153849737,
-          "display": "$153.8M"
+          "value": 153056982,
+          "display": "$153.1M"
         },
         {
           "chain": "Arbitrum",
-          "value": 26157,
+          "value": 26158,
           "display": "$26.2K"
         },
         {
@@ -559,13 +559,13 @@
       "status": "active",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/20-bio.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "tvl_total",
           "group": "tvl",
           "label": "TVL",
-          "value": 1673427,
+          "value": 1697274,
           "unit": "usd",
           "display": "$1.7M",
           "change": null,
@@ -578,13 +578,13 @@
       "chain_breakdown": [
         {
           "chain": "Ethereum",
-          "value": 999835.97392,
-          "display": "$999.8K"
+          "value": 1012546.72441,
+          "display": "$1.0M"
         },
         {
           "chain": "Base",
-          "value": 673591.50928,
-          "display": "$673.6K"
+          "value": 684727.74719,
+          "display": "$684.7K"
         }
       ],
       "open_adapter_work": [],
@@ -597,16 +597,16 @@
       "status": "active",
       "summary": "DefiLlama exposes EigenCloud/EigenLayer supplier-side fees separately from zero protocol revenue; Darkbloom paid usage, provider revenue and EIGEN fee/burn routing still need stable aggregate adapters.",
       "methodology_file": "projects/23-eigencloud.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "total24h",
           "group": "fees_revenue",
           "label": "24h",
-          "value": 4375,
+          "value": 5826,
           "unit": "usd",
-          "display": "$4.4K",
-          "change": "+528.6%",
+          "display": "$5.8K",
+          "change": "+737.1%",
           "source_id": "defillama_eigencloud_fees",
           "source_url": "https://api.llama.fi/summary/fees/eigenlayer?dataType=dailyFees",
           "source_quality": "third_party_adapter",
@@ -700,7 +700,7 @@
       "status": "active",
       "summary": "DefiLlama covers Chutes revenue and TVL; Taostats subnet metrics remain manual/keyed until a public endpoint is confirmed.",
       "methodology_file": "projects/24-chutes.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [
         {
           "id": "total24h",
@@ -745,9 +745,9 @@
           "id": "tvl_total",
           "group": "tvl",
           "label": "TVL",
-          "value": 29397720,
+          "value": 30036225,
           "unit": "usd",
-          "display": "$29.4M",
+          "display": "$30.0M",
           "change": null,
           "source_id": "defillama_chutes_tvl",
           "source_url": "https://api.llama.fi/protocol/chutes",
@@ -758,8 +758,8 @@
       "chain_breakdown": [
         {
           "chain": "Bittensor",
-          "value": 29397720.21042,
-          "display": "$29.4M"
+          "value": 30036225.8901,
+          "display": "$30.0M"
         }
       ],
       "open_adapter_work": [],
@@ -774,7 +774,7 @@
       "status": "skipped",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/25-lium.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [],
       "chain_breakdown": [],
       "open_adapter_work": [],
@@ -789,7 +789,7 @@
       "status": "skipped",
       "summary": "Direct metrics collected from configured public sources.",
       "methodology_file": "projects/26-compute-horde.md#direct-data--kpi-methodology",
-      "last_refreshed": "2026-12-23T13:40:34Z",
+      "last_refreshed": "2026-12-23T22:52:31Z",
       "metrics": [],
       "chain_breakdown": [],
       "open_adapter_work": [],
