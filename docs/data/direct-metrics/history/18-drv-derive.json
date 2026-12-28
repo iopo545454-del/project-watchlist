@@ -2896,6 +2896,11 @@
         "t": "2026-12-27T22:11:30Z",
         "v": 8188.0,
         "source_id": "defillama_derive_fees"
+      },
+      {
+        "t": "2026-12-28T06:16:27Z",
+        "v": 13594.15,
+        "source_id": "defillama_derive_fees"
       }
     ],
     "total30d": [
@@ -5797,6 +5802,11 @@
       {
         "t": "2026-12-27T22:11:30Z",
         "v": 852847.0299999998,
+        "source_id": "defillama_derive_fees"
+      },
+      {
+        "t": "2026-12-28T06:16:27Z",
+        "v": 827248.6499999998,
         "source_id": "defillama_derive_fees"
       }
     ],
@@ -8700,6 +8710,11 @@
         "t": "2026-12-27T22:11:30Z",
         "v": 154096.0,
         "source_id": "defillama_derive_fees"
+      },
+      {
+        "t": "2026-12-28T06:16:27Z",
+        "v": 146866.15,
+        "source_id": "defillama_derive_fees"
       }
     ],
     "tvl_total": [
@@ -11597,43 +11612,18 @@
         "t": "2026-12-27T22:11:30Z",
         "v": 158180503.0,
         "source_id": "defillama_derive_tvl"
+      },
+      {
+        "t": "2026-12-28T06:16:27Z",
+        "v": 156109109.0,
+        "source_id": "defillama_derive_tvl"
       }
     ]
   },
   "events": [],
   "display_name": "DRV / Derive Protocol",
-  "generated_at": "2026-12-27T22:11:30Z",
+  "generated_at": "2026-12-28T06:16:27Z",
   "chain_breakdown": [
-    {
-      "t": "2026-09-27T05:15:13Z",
-      "values": [
-        {
-          "chain": "Hyperliquid L1",
-          "value": 53423393,
-          "display": "$53.4M"
-        },
-        {
-          "chain": "Base",
-          "value": 53276724,
-          "display": "$53.3M"
-        },
-        {
-          "chain": "OP Mainnet",
-          "value": 32067858,
-          "display": "$32.1M"
-        },
-        {
-          "chain": "Ethereum",
-          "value": 31638110,
-          "display": "$31.6M"
-        },
-        {
-          "chain": "Arbitrum",
-          "value": 19982990,
-          "display": "$20.0M"
-        }
-      ]
-    },
     {
       "t": "2026-09-27T11:58:45Z",
       "values": [
@@ -16970,6 +16960,26 @@
         {
           "chain": "OP Mainnet",
           "value": 19013,
+          "display": "$19.0K"
+        }
+      ]
+    },
+    {
+      "t": "2026-12-28T06:16:27Z",
+      "values": [
+        {
+          "chain": "Ethereum",
+          "value": 156063936,
+          "display": "$156.1M"
+        },
+        {
+          "chain": "Arbitrum",
+          "value": 26164,
+          "display": "$26.2K"
+        },
+        {
+          "chain": "OP Mainnet",
+          "value": 19008,
           "display": "$19.0K"
         }
       ]
